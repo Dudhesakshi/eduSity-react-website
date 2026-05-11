@@ -34,12 +34,17 @@ This project features a clean and interactive user interface with smooth scrolli
 ### Clone the Repository
 
 git clone https://github.com/Dudhesakshi/eduSity-react-website.git
+
+
 Navigate to Project Folder
 cd eduSity-react-website
+
 Install Dependencies
 npm install
+
 Start Development Server
 npm run dev
+
 📁 Project Structure
 eduSity-react-website/
 │── public/
