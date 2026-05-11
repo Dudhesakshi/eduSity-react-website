@@ -1,16 +1,69 @@
-# React + Vite
+# 🎓 EduSity - Modern University Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+EduSity is a modern, fully responsive university website built using React JS and Vite.  
+This project features a clean and interactive user interface with smooth scrolling, reusable React components, image sliders, and a functional contact form to deliver an engaging user experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+✨ Fully Responsive Design  
+✨ Smooth Scroll Navigation  
+✨ Interactive Hero Section  
+✨ Dynamic Image Slider  
+✨ Reusable React Components  
+✨ Functional Contact Form  
+✨ Modern UI/UX Design  
+✨ Fast Performance with Vite  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ⚛️ React JS
+- ⚡ Vite
+- 🎨 CSS3
+- 📜 JavaScript
+- 🌐 HTML5
+- 💫Bootstrap 
+
+---
+
+## 📂 Project Setup
+
+### Clone the Repository
+
+git clone https://github.com/Dudhesakshi/eduSity-react-website.git
+Navigate to Project Folder
+cd eduSity-react-website
+Install Dependencies
+npm install
+Start Development Server
+npm run dev
+📁 Project Structure
+eduSity-react-website/
+│── public/
+│── src/
+│   ├── Components/
+│   ├── Assets/
+│   ├── App.jsx
+│   └── main.jsx
+│── package.json
+│── vite.config.js
+
+
+🌟 Highlights
+Clean and modern design
+Mobile-friendly layout
+Optimized performance using Vite
+Component-based architecture
+
+🔮 Future Enhancements
+Student Login System
+Backend Integration
+Course Management
+Dark Mode
+Advanced Animations
+
+👩‍💻 Author
+Sakshi Dudhe
